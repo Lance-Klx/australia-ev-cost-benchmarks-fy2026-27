@@ -1,11 +1,15 @@
 # Australia EV & Petrol Cost Benchmarks (FY2026–27)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](./LICENSE)
+[![Dataset Release](https://img.shields.io/badge/Release-v2026.12-0f766e.svg)](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/releases)
 [![Live Calculator](https://img.shields.io/badge/Interactive_Calculator-carcostiq.com-0f4c5c.svg)](https://www.carcostiq.com)
 
 Open, citation-ready Australian benchmark dataset covering **all 8 states and territories** (FY2026–27 electricity tariffs, petrol & diesel prices, and ATO PCG 2024/2 `5.47c/km` EV home-charging math) plus **25 representative 2026 EV, PHEV, hybrid, petrol, and diesel vehicles** (public OEM pricing & ADR 81/02 Green Vehicle Guide consumption).
 
 Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-signup Australian 5-year Total Cost of Ownership (TCO) and EV novated lease calculator covering **58 local vehicles** across all 8 states.
+
+![FY2026-27 Australian 8-State 5-Year Energy Cost Benchmark — EV vs Hybrid vs Petrol](./charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png)
+*High-resolution chart (`charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png`) is free to republish in articles, reports, and dashboards under CC BY 4.0 with attribution to CarCostIQ.*
 
 > **Interactive tools using this data:**
 > - **Full 58-model 5-Year EV vs Hybrid vs Petrol Calculator:** https://www.carcostiq.com
@@ -18,10 +22,13 @@ Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-
 
 ## Files in This Repository
 
-| File | Rows | Description |
+| File | Rows / Type | Description |
 | --- | ---: | --- |
-| [`data/au_8_states_energy_fuel_benchmarks_fy2026_27.csv`](./data/au_8_states_energy_fuel_benchmarks_fy2026_27.csv) | 8 | FY2026–27 home electricity (c/kWh), public DC benchmark (60c/kWh), petrol & diesel (c/L), ATO 5.47c/km shortcut delta, and illustrative 15,000 km/yr energy spend per state |
-| [`data/au_25_representative_vehicles_public_specs_2026.csv`](./data/au_25_representative_vehicles_public_specs_2026.csv) | 25 | Representative 2026 AU vehicles across all 5 powertrains (10 EVs, 4 PHEVs, 5 Hybrids, 3 Petrol, 3 Diesel) with public pricing basis, GVG consumption, and FY2026–27 FBT exemption status |
+| [`data/au_8_states_energy_fuel_benchmarks_fy2026_27.csv`](./data/au_8_states_energy_fuel_benchmarks_fy2026_27.csv) | 8 rows | FY2026–27 home electricity (c/kWh), public DC benchmark (60c/kWh), petrol & diesel (c/L), ATO 5.47c/km shortcut delta, and illustrative 15,000 km/yr energy spend per state |
+| [`data/au_25_representative_vehicles_public_specs_2026.csv`](./data/au_25_representative_vehicles_public_specs_2026.csv) | 25 rows | Representative 2026 AU vehicles across all 5 powertrains (10 EVs, 4 PHEVs, 5 Hybrids, 3 Petrol, 3 Diesel) with public pricing basis, GVG consumption, and FY2026–27 FBT exemption status |
+| [`charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png`](./charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png) | PNG | Publication-ready 8-state 5-year (75,000 km) EV vs Hybrid vs Petrol energy comparison graphic |
+| [`datapackage.json`](./datapackage.json) | Schema | Frictionless Data Package metadata and field schema for automated Python/R/AI ingestion |
+| [`CITATION.cff`](./CITATION.cff) | Citation | Standard Citation File Format metadata (enables GitHub's *Cite this repository* button) |
 
 ---
 
@@ -43,7 +50,24 @@ Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-
 ### Key Findings (FY2026–27)
 1. **ATO 5.47c/km beats flat grid tariffs in 6 of 8 jurisdictions:** From 1 April 2026, ATO PCG 2024/2 lifts the EV home-charging shortcut rate from 4.20c/km to **5.47c/km** ($820.50/yr pre-tax at 15,000 km). For a 15.4 kWh/100 km EV, flat home tariffs are cheaper than 5.47c/km in VIC, QLD, TAS, NT, NSW, and WA — only flat-tariff **SA (6.45c/km)** and **ACT (5.70c/km)** sit above the shortcut rate.
 2. **Cheapest EV state vs most expensive:** **Victoria (27.4c/kWh)** and **Queensland / Tasmania (28.0c/kWh)** deliver the lowest flat home charging costs; **Northern Territory (230.9c/L petrol)** and **ACT (219.7c/L petrol)** deliver the largest annual fuel-switching savings.
-3. **PHEV FBT rules:** Plug-in hybrids (PHEVs) lost Australia's federal FBT novated-lease exemption permanently on **1 April 2025**. Only zero-emissions battery EVs priced below the FY2026–27 LCT threshold (**$91,661**) qualify for FBT exemption.
+3. **PHEV FBT rules:** Plug-in hybrids (PHEVs) lost Australia's federal FBT novated-lease exemption permanently on **1 April 2025**. Only zero-emissions battery EVs priced below the FY2026–27 LCT threshold (**$91,661**) qualify for full FBT exemption today.
+4. **Upcoming 1 April 2027 EV FBT transition ($75,000 split):** Following Treasury's Electric Car Discount final report (5 May 2026), Australia's announced phased transition retains full 100% FBT exemption until **31 March 2027** (with existing leases grandfathered); from **1 April 2027 to 31 March 2029**, full exemption applies to eligible EVs at or below **$75,000** while eligible EVs above **$75,000 up to the LCT threshold** shift to a **25% FBT discount**; from **1 April 2029**, all eligible EVs below LCT move to a 25% discount (verify final enacted Treasury/ATO legislation before signing).
+
+---
+
+## Quick Start (Python / Direct CSV)
+
+Load the CSV benchmarks directly from GitHub Raw without cloning:
+
+```python
+import pandas as pd
+
+BASE = "https://raw.githubusercontent.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/main/data"
+states = pd.read_csv(f"{BASE}/au_8_states_energy_fuel_benchmarks_fy2026_27.csv")
+vehicles = pd.read_csv(f"{BASE}/au_25_representative_vehicles_public_specs_2026.csv")
+
+print(states[["state_code", "home_electricity_cents_per_kwh", "ato_shortcut_vs_flat_home_cents_per_km"]])
+```
 
 ---
 
@@ -58,12 +82,14 @@ Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-
 
 ---
 
-## Sources & Methodology
+## Sources, Updates & Related Open Tools
 
 - **Electricity tariffs:** Australian Energy Regulator (AER) Default Market Offer (NSW, QLD, SA), Essential Services Commission Victorian Default Offer (VIC), and state regulated standing-offer benchmarks (WA Synergy, TAS Aurora, NT Jacana, ACT ActewAGL) for FY2026–27.
 - **Petrol & diesel prices:** Australian Institute of Petroleum (AIP) weekly capital-city terminal/retail benchmark snapshots (late 2026).
 - **Vehicle prices & consumption:** Australian OEM published Manufacturer's List Price (MLP, excluding on-road costs) or national drive-away price where noted, paired with official ADR 81/02 energy/fuel consumption from the Australian Government Green Vehicle Guide.
 - **Full TCO & tax methodology:** https://www.carcostiq.com/methodology
+- **Spotted a price or tariff update?** Open a [GitHub Issue](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/issues) with the official OEM or state regulator link so we can verify and include it in the next scheduled release (`v2027.04` / `v2027.07`).
+- **Home solar & battery pairing (high-tariff states like SA & ACT):** Households modelling rooftop solar and home battery payback alongside EV charging can also use CarCostIQ's sister calculator **[SolarCostIQ](https://www.solarcostiq.com/ev-and-home-battery-australia)**.
 
 *Disclaimer: Factual public benchmarks and illustrative arithmetic only (ASIC RG 244). Not personal financial, credit, or tax advice.*
 
@@ -71,7 +97,7 @@ Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-
 
 ## Citation & License
 
-This dataset is released under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)**. You are free to share, chart, or reuse it in articles, research, or dashboards with attribution:
+This dataset is released under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)**. Use GitHub's **Cite this repository** button (via [`CITATION.cff`](./CITATION.cff)) or credit:
 
 ```text
 Source: CarCostIQ Australia EV & Petrol Cost Benchmarks (FY2026–27), https://www.carcostiq.com

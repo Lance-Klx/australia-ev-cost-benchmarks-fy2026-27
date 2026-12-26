@@ -1,0 +1,82 @@
+{
+  "profile": "tabular-data-package",
+  "name": "australia-ev-cost-benchmarks-fy2026-27",
+  "title": "Australia EV & Petrol Cost Benchmarks (FY2026–27)",
+  "description": "Open FY2026–27 Australian benchmark dataset covering all 8 states and territories (AER/state electricity tariffs, AIP petrol & diesel benchmarks, ATO PCG 2024/2 5.47c/km shortcut math) plus 25 representative 2026 AU vehicles across EV, PHEV, hybrid, petrol, and diesel powertrains.",
+  "version": "2026.12",
+  "homepage": "https://www.carcostiq.com",
+  "keywords": [
+    "australia",
+    "electric-vehicles",
+    "ev-charging",
+    "energy-tariffs",
+    "novated-lease",
+    "tco",
+    "open-data",
+    "csv"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "CarCostIQ",
+      "path": "https://www.carcostiq.com",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "au_8_states_energy_fuel_benchmarks_fy2026_27",
+      "path": "data/au_8_states_energy_fuel_benchmarks_fy2026_27.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "state_code", "type": "string", "description": "Australian state or territory abbreviation (NSW, VIC, QLD, SA, WA, TAS, NT, ACT)" },
+          { "name": "state_name", "type": "string", "description": "Full Australian state or territory name" },
+          { "name": "home_electricity_cents_per_kwh", "type": "number", "description": "Regulated flat/standing residential benchmark electricity tariff (c/kWh) for FY2026-27" },
+          { "name": "public_dc_fast_charging_cents_per_kwh", "type": "number", "description": "Illustrative public DC fast-charging benchmark rate (c/kWh)" },
+          { "name": "unleaded_petrol_cents_per_litre", "type": "number", "description": "AIP capital-city unleaded petrol benchmark price (c/L)" },
+          { "name": "diesel_cents_per_litre", "type": "number", "description": "AIP capital-city diesel benchmark price (c/L)" },
+          { "name": "ev_home_cost_cents_per_km_at_15_4kwh", "type": "number", "description": "Flat home charging cost per km for a 15.4 kWh/100 km EV (c/km)" },
+          { "name": "ato_pcg_2024_2_shortcut_cents_per_km", "type": "number", "description": "ATO PCG 2024/2 EV home-charging shortcut rate from 1 April 2026 (c/km)" },
+          { "name": "ato_shortcut_vs_flat_home_cents_per_km", "type": "number", "description": "5.47 minus flat home charging c/km (positive means ATO shortcut exceeds flat grid rate)" },
+          { "name": "illustrative_ev_home_aud_per_yr_15000km", "type": "integer", "description": "Illustrative annual home electricity spend at 15,000 km/yr for a 15.4 kWh/100 km EV (AUD)" },
+          { "name": "illustrative_petrol_suv_aud_per_yr_15000km", "type": "integer", "description": "Illustrative annual petrol spend at 15,000 km/yr for a 7.4 L/100 km SUV (AUD)" },
+          { "name": "illustrative_annual_energy_saving_aud", "type": "integer", "description": "Illustrative annual petrol-minus-EV energy difference at 15,000 km/yr (AUD)" },
+          { "name": "snapshot_fy", "type": "string", "description": "Australian financial year benchmark snapshot" }
+        ]
+      }
+    },
+    {
+      "name": "au_25_representative_vehicles_public_specs_2026",
+      "path": "data/au_25_representative_vehicles_public_specs_2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "brand", "type": "string", "description": "Vehicle manufacturer brand" },
+          { "name": "model_variant", "type": "string", "description": "Australian model and trim variant" },
+          { "name": "powertrain", "type": "string", "description": "Powertrain category (EV, PHEV, Hybrid, Petrol, Diesel)" },
+          { "name": "vehicle_class", "type": "string", "description": "Body/segment class (SUV, Small SUV, Sedan, Hatchback, Ute)" },
+          { "name": "benchmark_price_aud", "type": "integer", "description": "Public Australian benchmark price in AUD" },
+          { "name": "price_basis", "type": "string", "description": "Pricing basis: MSRP_ex_ORC (excludes on-road costs) or Driveaway" },
+          { "name": "electric_kwh_per_100km", "type": "number", "description": "Official ADR 81/02 electric energy consumption (kWh/100 km) for EVs and PHEVs" },
+          { "name": "fuel_l_per_100km_ice_or_depleted", "type": "number", "description": "Official ADR 81/02 combined fuel consumption (L/100 km); depleted-battery reference for PHEVs" },
+          { "name": "fbt_exempt_fy2026_27", "type": "boolean", "description": "Whether model qualifies for federal EV FBT exemption under $91,661 LCT in FY2026-27" },
+          { "name": "public_source", "type": "string", "description": "Public OEM and Australian Government Green Vehicle Guide reference" },
+          { "name": "snapshot_year", "type": "integer", "description": "Calendar year of public benchmark snapshot" }
+        ]
+      }
+    }
+  ]
+}

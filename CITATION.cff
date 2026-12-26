@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or chart this dataset in an article, report, or dashboard, please cite it using the metadata below."
+type: dataset
+title: "Australia EV & Petrol Cost Benchmarks (FY2026–27)"
+abstract: "Open, citation-ready Australian benchmark dataset covering all 8 states and territories (FY2026–27 electricity tariffs, petrol & diesel prices, and ATO PCG 2024/2 5.47c/km EV home-charging math) plus 25 representative 2026 EV, PHEV, hybrid, petrol, and diesel vehicles."
+authors:
+  - family-names: "Kong"
+    given-names: "Lance"
+    affiliation: "CarCostIQ"
+version: "2026.12"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27"
+url: "https://www.carcostiq.com"
+keywords:
+  - "australia"
+  - "electric-vehicles"
+  - "ev-charging"
+  - "energy-tariffs"
+  - "novated-lease"
+  - "tco"
+  - "open-data"
+  - "dataset"
