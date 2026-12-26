@@ -1,0 +1,26 @@
+brand,model_variant,powertrain,vehicle_class,benchmark_price_aud,price_basis,electric_kwh_per_100km,fuel_l_per_100km_ice_or_depleted,fbt_exempt_fy2026_27,public_source,snapshot_year
+Tesla,Model Y RWD,EV,SUV,58900,MSRP_ex_ORC,15.4,,true,OEM AU & Green Vehicle Guide,2026
+Tesla,Model 3 RWD,EV,Sedan,45900,MSRP_ex_ORC,12.2,,true,OEM AU & Green Vehicle Guide,2026
+BYD,Sealion 7 Premium RWD,EV,SUV,54990,MSRP_ex_ORC,19.9,,true,OEM AU & Green Vehicle Guide,2026
+BYD,Atto 3,EV,Small SUV,41990,MSRP_ex_ORC,16.0,,true,OEM AU & Green Vehicle Guide,2026
+BYD,Dolphin,EV,Hatchback,29990,MSRP_ex_ORC,14.2,,true,OEM AU & Green Vehicle Guide,2026
+MG,MG4 EV Urban Essence 43,EV,Hatchback,31990,Driveaway,16.5,,true,OEM AU & Green Vehicle Guide,2026
+Zeekr,7X Standard RWD,EV,SUV,57900,MSRP_ex_ORC,14.7,,true,OEM AU & Green Vehicle Guide,2026
+Geely,EX5 Complete,EV,SUV,41990,MSRP_ex_ORC,16.0,,true,OEM AU & Green Vehicle Guide,2026
+XPeng,New G6 RWD Standard Range,EV,SUV,51800,MSRP_ex_ORC,16.6,,true,OEM AU & Green Vehicle Guide,2026
+Kia,EV3 Air Standard Range,EV,Small SUV,47600,MSRP_ex_ORC,14.9,,true,OEM AU & Green Vehicle Guide,2026
+BYD,Shark 6 Premium,PHEV,Ute,57900,MSRP_ex_ORC,21.6,7.9,false,OEM AU & GVG (PHEV depleted-ICE ref),2026
+BYD,Sealion 6 Premium,PHEV,SUV,52990,MSRP_ex_ORC,16.9,5.8,false,OEM AU & GVG (PHEV depleted-ICE ref),2026
+Ford,Ranger Hybrid (PHEV) XL,PHEV,Ute,59000,Driveaway,18.9,8.8,false,OEM AU & GVG (PHEV depleted-ICE ref),2026
+Mitsubishi,Outlander PHEV ES AWD,PHEV,SUV,58990,MSRP_ex_ORC,22.0,7.7,false,OEM AU & GVG (PHEV depleted-ICE ref),2026
+Toyota,RAV4 Hybrid GX,Hybrid,SUV,45990,MSRP_ex_ORC,,4.5,false,OEM AU & Green Vehicle Guide,2026
+Toyota,Corolla Hybrid,Hybrid,Sedan,32110,MSRP_ex_ORC,,4.0,false,OEM AU & Green Vehicle Guide,2026
+Toyota,Camry Hybrid,Hybrid,Sedan,39990,MSRP_ex_ORC,,4.0,false,OEM AU & Green Vehicle Guide,2026
+Hyundai,Kona Hybrid,Hybrid,Small SUV,36950,MSRP_ex_ORC,,3.9,false,OEM AU & Green Vehicle Guide,2026
+Subaru,Forester Hybrid AWD,Hybrid,SUV,46990,Driveaway,,6.2,false,OEM AU & Green Vehicle Guide,2026
+Mazda,CX-5 Pure,Petrol,SUV,39990,MSRP_ex_ORC,,7.4,false,OEM AU & Green Vehicle Guide,2026
+Hyundai,Tucson,Petrol,SUV,39100,MSRP_ex_ORC,,8.1,false,OEM AU & Green Vehicle Guide,2026
+Mazda,Mazda3 G20 Evolve,Petrol,Sedan,33710,MSRP_ex_ORC,,5.9,false,OEM AU & Green Vehicle Guide,2026
+Toyota,HiLux SR5 4x4 Double Cab,Diesel,Ute,65990,MSRP_ex_ORC,,7.2,false,OEM AU & Green Vehicle Guide,2026
+Ford,Ranger XLT V6 4x4 Double Cab,Diesel,Ute,67990,MSRP_ex_ORC,,8.4,false,OEM AU & Green Vehicle Guide,2026
+Isuzu,D-Max SX 4x4 Crew Cab,Diesel,Ute,52200,MSRP_ex_ORC,,6.6,false,OEM AU & Green Vehicle Guide,2026

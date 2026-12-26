@@ -1,0 +1,9 @@
+state_code,state_name,home_electricity_cents_per_kwh,public_dc_fast_charging_cents_per_kwh,unleaded_petrol_cents_per_litre,diesel_cents_per_litre,ev_home_cost_cents_per_km_at_15_4kwh,ato_pcg_2024_2_shortcut_cents_per_km,ato_shortcut_vs_flat_home_cents_per_km,illustrative_ev_home_aud_per_yr_15000km,illustrative_petrol_suv_aud_per_yr_15000km,illustrative_annual_energy_saving_aud,snapshot_fy
+NSW,New South Wales,33.1,60.0,199.8,253.3,5.10,5.47,0.37,765,2218,1453,FY2026-27
+VIC,Victoria,27.4,60.0,196.1,253.0,4.22,5.47,1.25,633,2177,1544,FY2026-27
+QLD,Queensland,28.0,60.0,202.2,255.6,4.31,5.47,1.16,647,2244,1597,FY2026-27
+SA,South Australia,41.9,60.0,190.2,244.7,6.45,5.47,-0.98,968,2111,1143,FY2026-27
+WA,Western Australia,33.3,60.0,193.3,246.6,5.13,5.47,0.34,769,2146,1377,FY2026-27
+TAS,Tasmania,28.0,60.0,205.3,253.4,4.31,5.47,1.16,647,2279,1632,FY2026-27
+NT,Northern Territory,31.7,60.0,230.9,262.2,4.88,5.47,0.59,732,2563,1831,FY2026-27
+ACT,Australian Capital Territory,37.0,60.0,219.7,270.8,5.70,5.47,-0.23,855,2439,1584,FY2026-27
