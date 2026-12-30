@@ -109,3 +109,5 @@ Source: CarCostIQ Australia EV & Petrol Cost Benchmarks (FY2026–27), https://w
 Also archived on Zenodo (permanent Concept DOI): https://doi.org/10.5281/zenodo.25784334
 
 Also published on Kaggle: https://www.kaggle.com/datasets/lancekong/australia-ev-and-petrol-cost-benchmarks-fy2026-27
+
+Also published on Hugging Face Datasets: https://huggingface.co/datasets/lanceKong/australia-ev-cost-benchmarks-fy2026-27
