@@ -1,22 +1,24 @@
 # Australia EV & Petrol Cost Benchmarks (FY2026–27)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](./LICENSE)
-[![Dataset Release](https://img.shields.io/badge/Release-v2026.12-0f766e.svg)](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/releases)
+[![Dataset Release](https://img.shields.io/badge/Release-v2026.12.1-0f766e.svg)](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/releases)
 [![Live Calculator](https://img.shields.io/badge/Interactive_Calculator-carcostiq.com-0f4c5c.svg)](https://www.carcostiq.com)
 
 Open, citation-ready Australian benchmark dataset covering **all 8 states and territories** (FY2026–27 electricity tariffs, petrol & diesel prices, and ATO PCG 2024/2 `5.47c/km` EV home-charging math) plus **25 representative 2026 EV, PHEV, hybrid, petrol, and diesel vehicles** (public OEM pricing & ADR 81/02 Green Vehicle Guide consumption).
 
-Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-signup Australian 5-year Total Cost of Ownership (TCO) and EV novated lease calculator covering **58 local vehicles** across all 8 states.
+Maintained by **[CarCostIQ](https://www.carcostiq.com)** — an independent, no-signup Australian 5-year Total Cost of Ownership (TCO) and EV novated lease calculator covering **65 local vehicles** across all 8 states.
 
 ![FY2026-27 Australian 8-State 5-Year Energy Cost Benchmark — EV vs Hybrid vs Petrol](./charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png)
 *High-resolution chart (`charts/au_8_state_ev_vs_petrol_5yr_fy2026_27.png`) is free to republish in articles, reports, and dashboards under CC BY 4.0 with attribution to CarCostIQ.*
 
 > **Interactive tools using this data:**
-> - **Full 58-model 5-Year EV vs Hybrid vs Petrol Calculator:** https://www.carcostiq.com
-> - **FY2026–27 EV Novated Lease Calculator & Broker Quote APR Auditor:** https://www.carcostiq.com/novated-lease-calculator-australia
-> - **19 Head-to-Head Australian Car Comparisons (incl. EV vs EV):** https://www.carcostiq.com/compare
+> - **Full 65-model 5-Year EV vs Hybrid vs Petrol Calculator:** https://www.carcostiq.com
+> - **EV Novated Lease Calculator & Broker Quote APR Auditor (2027):** https://www.carcostiq.com/novated-lease-calculator-australia
+> - **2027 EV FBT $75,000 Cap & 31 March Deadline Calculator:** https://www.carcostiq.com/ev-fbt-exemption-2027-australia
+> - **Free RFBA Risk Check (HECS, MLS, Childcare & Div 293):** https://www.carcostiq.com/rfba-hecs-childcare-calculator-australia
+> - **23 Head-to-Head Australian Car Comparisons (incl. EV vs EV):** https://www.carcostiq.com/compare
 > - **ATO 5.47c/km Home Charging Shortcut Guide (8 States):** https://www.carcostiq.com/learn/ato-ev-home-charging-rate-australia-2026-27
-> - **20 FBT-Exempt EVs Under $91,661 LCT (FY2026–27):** https://www.carcostiq.com/learn/fbt-exempt-ev-list-australia-2026-27
+> - **27 FBT-Exempt EVs Under $91,661 LCT (FY2026–27):** https://www.carcostiq.com/learn/fbt-exempt-ev-list-australia-2026-27
 
 ---
 

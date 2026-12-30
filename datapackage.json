@@ -3,7 +3,7 @@
   "name": "australia-ev-cost-benchmarks-fy2026-27",
   "title": "Australia EV & Petrol Cost Benchmarks (FY2026–27)",
   "description": "Open FY2026–27 Australian benchmark dataset covering all 8 states and territories (AER/state electricity tariffs, AIP petrol & diesel benchmarks, ATO PCG 2024/2 5.47c/km shortcut math) plus 25 representative 2026 AU vehicles across EV, PHEV, hybrid, petrol, and diesel powertrains.",
-  "version": "2026.12",
+  "version": "2026.12.1",
   "homepage": "https://www.carcostiq.com",
   "keywords": [
     "australia",

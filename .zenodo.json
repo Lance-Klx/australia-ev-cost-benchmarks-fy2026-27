@@ -1,0 +1,50 @@
+{
+  "title": "Australia EV & Petrol Cost Benchmarks (FY2026–27): 8-State Energy Tariffs, Fuel Prices & 25-Vehicle Specs",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Kong, Lance",
+      "affiliation": "CarCostIQ"
+    }
+  ],
+  "description": "<p>Open, citation-ready Australian vehicle energy and total cost of ownership (TCO) benchmark dataset for <strong>FY2026–27</strong>, maintained by CarCostIQ using verifiable public Australian regulatory, energy, and OEM sources (zero broker lead capture).</p><p>Includes two machine-readable CSV tables (with Frictionless <code>datapackage.json</code> schema and <code>CITATION.cff</code> metadata) plus a CC BY 4.0 publication-ready 8-state chart: (1) FY2026–27 residential electricity tariffs (AER DMO, ESC VDO, and state regulated tariffs), AIP capital-city petrol and diesel benchmarks, and ATO PCG 2024/2 <code>5.47c/km</code> EV home-charging shortcut deltas across NSW, VIC, QLD, SA, WA, TAS, NT, and ACT; and (2) 25 representative 2026 Australian vehicles across EV, PHEV, Hybrid, Petrol, and Diesel powertrains with public pricing basis, Australian Government Green Vehicle Guide (ADR 81/02) efficiency ratings, and FY2026–27 EV FBT exemption eligibility under the A$91,661 LCT threshold.</p><ul><li>Australian EV Novated Lease Calculator &amp; Quote Rate Auditor (2027): <a href=\"https://www.carcostiq.com/novated-lease-calculator-australia\">https://www.carcostiq.com/novated-lease-calculator-australia</a></li><li>2027 EV FBT $75,000 Cap &amp; 31 March Deadline Calculator: <a href=\"https://www.carcostiq.com/ev-fbt-exemption-2027-australia\">https://www.carcostiq.com/ev-fbt-exemption-2027-australia</a></li><li>Methodology, Formulas &amp; Official Public Sources: <a href=\"https://www.carcostiq.com/methodology\">https://www.carcostiq.com/methodology</a></li><li>Companion Kaggle Dataset &amp; EDA Notebook (Usability 10.00): <a href=\"https://www.kaggle.com/datasets/lancekong/australia-ev-and-petrol-cost-benchmarks-fy2026-27\">https://www.kaggle.com/datasets/lancekong/australia-ev-and-petrol-cost-benchmarks-fy2026-27</a></li></ul>",
+  "keywords": [
+    "Australia",
+    "Electric Vehicles",
+    "EV Running Costs",
+    "Total Cost of Ownership",
+    "Novated Lease",
+    "FBT Exemption",
+    "FY2026-27",
+    "ATO 5.47c/km",
+    "Australian Electricity Tariffs",
+    "AIP Fuel Prices",
+    "CarCostIQ"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://www.carcostiq.com",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://www.carcostiq.com/novated-lease-calculator-australia",
+      "relation": "isReferencedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://www.carcostiq.com/rfba-hecs-childcare-calculator-australia",
+      "relation": "isReferencedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://www.kaggle.com/datasets/lancekong/australia-ev-and-petrol-cost-benchmarks-fy2026-27",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "language": "eng"
+}
