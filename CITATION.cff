@@ -8,6 +8,7 @@ authors:
     given-names: "Lance"
     affiliation: "CarCostIQ"
 version: "2026.12.1"
+doi: "10.5281/zenodo.25784334"
 date-released: "2026-12-30"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27"

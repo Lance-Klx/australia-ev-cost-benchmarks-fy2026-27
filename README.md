@@ -1,5 +1,6 @@
 # Australia EV & Petrol Cost Benchmarks (FY2026–27)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25784334.svg)](https://doi.org/10.5281/zenodo.25784334)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](./LICENSE)
 [![Dataset Release](https://img.shields.io/badge/Release-v2026.12.1-0f766e.svg)](https://github.com/Lance-Klx/australia-ev-cost-benchmarks-fy2026-27/releases)
 [![Live Calculator](https://img.shields.io/badge/Interactive_Calculator-carcostiq.com-0f4c5c.svg)](https://www.carcostiq.com)
@@ -104,5 +105,7 @@ This dataset is released under **[Creative Commons Attribution 4.0 International
 ```text
 Source: CarCostIQ Australia EV & Petrol Cost Benchmarks (FY2026–27), https://www.carcostiq.com
 ```
+
+Also archived on Zenodo (permanent Concept DOI): https://doi.org/10.5281/zenodo.25784334
 
 Also published on Kaggle: https://www.kaggle.com/datasets/lancekong/australia-ev-and-petrol-cost-benchmarks-fy2026-27
